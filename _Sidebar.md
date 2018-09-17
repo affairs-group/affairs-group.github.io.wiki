@@ -1,4 +1,4 @@
 ##  Getting Started
-*  Hand by Hand
+### [Hand by Hand](https://github.com/affairs-group/affairs-group.github.io/wiki/Hand-by-Hand)
 ##  Standard
-*  Commits
+### [Commits](https://github.com/affairs-group/affairs-group.github.io/wiki/Commits)
