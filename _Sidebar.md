@@ -1,5 +1,4 @@
-#  Index
-##  Home
-##  开发者必读
-*  Getting Started
+##  Getting Started
+*  Hand by Hand
+##  Standard
 *  Commits
